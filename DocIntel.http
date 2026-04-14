@@ -1,0 +1,6 @@
+@DocIntel_HostAddress = http://localhost:5279
+
+GET {{DocIntel_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

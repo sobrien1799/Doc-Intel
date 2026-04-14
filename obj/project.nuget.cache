@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "5rLuoMaoB0E=",
+  "success": true,
+  "projectFilePath": "C:\\HDD Storage\\A (2TB - 5400)\\Projects\\Doc-Intel\\DocIntel\\DocIntel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mekah\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "C:\\Users\\mekah\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
